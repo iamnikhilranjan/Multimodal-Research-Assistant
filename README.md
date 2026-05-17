@@ -1,16 +1,5 @@
 # 🔬 Multimodal RAG Research Assistant
 
-![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python)
-![LangChain](https://img.shields.io/badge/LangChain-Framework-green?style=flat-square)
-![FAISS](https://img.shields.io/badge/VectorDB-FAISS-orange?style=flat-square)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-Spaces-yellow?style=flat-square&logo=huggingface)
-![Streamlit](https://img.shields.io/badge/UI-Streamlit-red?style=flat-square&logo=streamlit)
-![Status](https://img.shields.io/badge/Stage-Live-brightgreen?style=flat-square)
-
----
-
----
-
 ## 🧠 What This Does
 
 A production-grade multi-source RAG system that lets you
@@ -25,12 +14,6 @@ research and discuss content from 5 different source types
    ask questions across all sources simultaneously
 3. **For** — GenAI / RAG Engineer / LLM Developer hiring
    managers looking for real multi-source RAG proof
-
----
-
-## 🌐 Live Demo
-
-
 
 ---
 
