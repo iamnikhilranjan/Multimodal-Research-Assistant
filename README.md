@@ -9,21 +9,6 @@
 
 ---
 
-## 📋 Table of Contents
-
-- [What This Does](#-what-this-does)
-- [Live Demo](#-live-demo)
-- [Sources Supported](#-sources-supported)
-- [Architecture](#-architecture)
-- [What I Built](#-what-i-built)
-- [RAG Pipeline Deep Dive](#-rag-pipeline-deep-dive)
-- [Quick Start](#-quick-start)
-- [Environment Variables](#-environment-variables)
-- [Tech Stack](#-tech-stack)
-- [Project Status](#-project-status)
-- [Links](#-links)
-- [Author](#-author)
-
 ---
 
 ## 🧠 What This Does
